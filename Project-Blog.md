@@ -2,6 +2,9 @@
 
 News and updates...
 
+## 2023-01-18
+The new code uploaded today contains design tweaks and extensions with a view to supporting Spring SessionRepository. Please note that this is still only a prototype.
+
 ## 2023-01-11
 ### New Year, New Code
 Today I removed the old repository and started over.
